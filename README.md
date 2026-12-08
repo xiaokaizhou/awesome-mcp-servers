@@ -339,6 +339,7 @@ Marketing and analytics tools.
 - Google Ads — https://github.com/gomarble-ai/google-ads-mcp-server
 
 ---
+- [NicheRadar](https://nicheradar.lumorb.com/use-cases/mcp-opportunity-api?utm_source=github&utm_medium=directory&utm_campaign=nr11_mcp_awesome&utm_content=yuzehao_mcp) - AI B2B/SaaS blue-ocean demand, incumbent competitor gap, and structured ICP brief intelligence via OpenAPI REST, MCP tool specs, and Webhooks (free public JSON feed at `https://nicheradar.lumorb.com/api/opportunities`).
 
 ## Category: Note Taking (📝)
 
